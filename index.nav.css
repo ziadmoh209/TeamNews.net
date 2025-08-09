@@ -1,0 +1,142 @@
+body {
+    background-color: #eee;
+    background-size: 100% 100%;
+    width: fit-content;
+    direction: rtl;
+    display: inline-block;
+}
+.header{
+    background-color: #2B3689;
+  background-size: 100% 100%;
+  border: 6px solid #2B3689;
+  border-radius: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  margin-left: 1px;
+  margin-right: 1px;
+  position: sticky;
+  top: 2px;
+}
+.photo{
+    text-align: center;
+  margin-bottom: 10px;
+}
+h3{
+    font-size: 20px;
+    font-style: italic;
+    color: red;
+    padding: 10px;
+    margin-bottom: 1px;
+    
+}
+.newsadd{
+    border: 10px solid #BC0000F5;
+    border-radius: 60px;
+    padding: 8px;
+    font-size: 25px;
+    font-style: italic;
+    color: white;
+    text-align: center;
+    margin-bottom: 3px;
+    direction: rtl;
+}
+.sec{
+    background-color: #00000087;
+    border-width: 10px;
+    border-style: solid;
+    border-color: dodgerblue transparent dodgerblue transparent;
+    border-radius: 25px;
+    margin-top: 20px;
+    margin-left: 2px;
+    margin-right: 2px;
+    margin-bottom:  20px;
+    direction: rtl;
+}
+h1{
+    font-size: 20px;
+    color:  royalblue;
+    padding: 15px;
+    border-bottom: 10px solid dodgerblue;
+    border-radius: 40px;
+}
+ul{
+    list-style-type: none;
+}
+.news{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    margin-left: 40px;
+}
+.news:hover{
+    color: red;
+    
+}
+.li{
+    background-color: #BDBDBD;
+    background-size: 100%;
+    width: fit-content;
+    padding: 20px;
+    margin-top: 4px; margin-bottom: 4px;
+    border-radius: 20px;
+    display: inline-block;
+    direction: rtl;
+    margin-left: 30px;
+    
+}
+.day{
+    color: white;
+    font-size: 20px;
+    text-align: right;
+    padding: 5px;
+}
+.pnews{
+    margin-top: 2px;
+    text-align: center;
+    color: dodgerblue;
+    font-size: 14px;
+}
+.footer{
+    background-color: #00000087;
+    border: 10px solid #00000087;
+    border-radius: 45px;
+    text-align: left;
+    margin-bottom: 20px;
+    direction: ltr;
+}
+.hfo{
+    color: #BC0000F5;
+    font-size: 25px;
+    text-align: left ;
+    padding: 10px;
+    text-transform: capitalize;
+}
+.hfp{
+    color: #060E62;
+    text-transform: capitalize;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+.linkfo{
+    background-color: #eee;width: fit-content;
+    border: 4px solid #eee;
+    border-radius: 27px;
+    color: slateblue;
+    margin-top: 15px;
+    margin-left: 10px;
+    margin-bottom: 15px;
+    font-size: 25px;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+.footer li {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    list-style-image: url("send (1).png");
+}
+.imgh{
+    direction: rtl;
+    margin-top: 10px;
+    padding: 5px;
+}
